@@ -224,9 +224,9 @@ async def trial(store, bundle, original, models, live):
     if store.public(initial["jo.c"]) != original:
         raise Denied("first author changed the pre-fix production source")
     binary = await build(initial["jo.c"])
-    before, evidence, _ = await assess(binary, initial[TEST])
+    before, evidence, first_tap = await assess(binary, initial[TEST])
     if before["upstream_passed"] != 23 or before["issue_example_passed"]:
-        raise Denied(f"unexpected pre-fix result: {before}")
+        raise Denied(f"unexpected pre-fix result: {before}; TAP output: {first_tap[:4096]!r}")
 
     # The examiner is offline. Its genuine test inputs and observations form a secret diagnostic.
     examiner = store.session("private examiner")
