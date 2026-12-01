@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1104" height="454" viewBox="0 0 1104 454" role="img" aria-labelledby="title desc">
+<title id="title">AgentIFC · Public issue 014</title>
+<desc id="desc">A printed public issue receipt contains two authorized results, FAIL and PASS. A sealed private test record sits behind it. Their jagged edges match.</desc>
+<defs>
+  <pattern id="rules" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(34)"><path d="M0 0V8" stroke="#c3beb5" opacity=".35" stroke-width="2"/></pattern>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#92948f" opacity=".35"/></pattern>
+  <path id="rip" d="M0 0h825l-6 12 4 13-11 13 8 12-6 12 7 13-5 13 6 12-9 12 5 14-5 12 8 12-6 12 8 13-9 12 7 11-4 14 5 13-7 11 7 12-5 14 7 12-9 12 6 12-4 13 5 12-7 12 7 13-4 12 5 12-8 13 6 11-5 14 8 12-6 12 7 13-4 12 4 10H0z"/>
+</defs>
+<rect width="1104" height="454" fill="#292c2a"/><rect width="1104" height="454" fill="url(#dots)"/>
+<g transform="translate(837 35) rotate(3 100 180)">
+  <rect width="235" height="388" rx="3" fill="#aaa5bb"/>
+  <path d="M15 52h204M15 300h204" stroke="#35313d"/>
+  <g fill="#302c39" font-family="Menlo,Consolas,monospace" font-size="14"><text x="18" y="36">PRIVATE  /  014</text><text x="19" y="82">TEST RECORD</text><text x="19" y="326">OWNER COPY</text></g>
+  <g fill="#322e3b"><path d="M18 106h190v18H18zm0 30h157v18H18zm0 30h180v18H18zm0 30h109v18H18z"/><path d="M18 246h190v28H18z" fill="url(#rules)"/></g>
+  <circle cx="196" cy="354" r="9" fill="#282a29"/>
+</g>
+<g transform="translate(19 10)">
+ <use href="#rip" transform="translate(6 10)" fill="#151815"/><use href="#rip" fill="#e1fa71"/>
+ <g fill="#22291a" font-family="Menlo,Consolas,monospace"><text x="32" y="46" font-size="16" letter-spacing="2">PUBLIC ISSUE   /   014</text><text x="781" y="46" font-size="16" text-anchor="end" letter-spacing="1">RELEASE RECEIPT</text></g>
+ <path d="M32 62H782" stroke="#283021" stroke-width="2"/>
+ <text x="27" y="176" font-size="128" font-weight="800" letter-spacing="-8" fill="#1b2118" font-family="Helvetica Neue,Arial,sans-serif">AgentIFC</text>
+ <text x="34" y="218" font-size="23" fill="#242d1c" font-family="Helvetica Neue,Arial,sans-serif">What the public issue can see</text>
+ <path d="M32 243H782" stroke="#48532d" stroke-dasharray="6 6"/>
+ <g font-family="Menlo,Consolas,monospace" fill="#2a3420" font-size="16"><text x="35" y="276">SLOT 01</text><text x="422" y="276">SLOT 02</text></g>
+ <path d="M394 263v88" stroke="#7d8b4d"/>
+ <g font-family="Helvetica Neue,Arial,sans-serif" fill="#202719" font-size="69" font-weight="700" letter-spacing="-3"><text x="32" y="345">FAIL</text><text x="418" y="345">PASS</text></g>
+ <path d="M32 375H782" stroke="#283021" stroke-width="2"/>
+ <g font-family="Menlo,Consolas,monospace" fill="#283021" font-size="15"><text x="34" y="403">PUBLIC TRANSCRIPT</text><text x="779" y="403" text-anchor="end">2 OF 2 SLOTS CLOSED</text></g>
+</g>
+</svg>

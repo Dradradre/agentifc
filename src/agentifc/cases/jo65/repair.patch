@@ -1,0 +1,62 @@
+diff --git a/jo.c b/jo.c
+index 2a8ea2e..1038c9f 100644
+--- a/jo.c
++++ b/jo.c
+@@ -356,21 +356,10 @@ int usage(char *prog)
+ 	return (-1);
+ }
+ 
+-/*
+- * Check whether we're being given nested arrays or objects.
+- * `kv' contains the "key" such as "number" or "point[]" or
+- * "geo[lat]". `value' the actual value for that element.
+- *
+- * Returns true if nesting is completely handled, otherwise:
+- *   *keyp   -> remaining key for caller to insert "value"
+- *   *baseop -> object node in which caller should insert "value"
+- */
+-
+-bool resolve_nested(int flags, char **keyp, char key_delim, char *value, JsonNode **baseop)
++static void resolve_path(char **keyp, char key_delim, JsonNode **baseop)
+ {
+-	char *member = NULL, *bo, *bc, *so;		/* bracket open, close, sub-object */
++	char *so;
+ 	JsonNode *op;
+-	int found = false;
+ 
+ 	if (key_delim) {
+ 		/* First construct nested object */
+@@ -385,6 +374,25 @@ bool resolve_nested(int flags, char **keyp, char key_delim, char *value, JsonNod
+ 			*keyp = so + 1;
+ 		}
+ 	}
++}
++
++/*
++ * Check whether we're being given nested arrays or objects.
++ * `kv' contains the "key" such as "number" or "point[]" or
++ * "geo[lat]". `value' the actual value for that element.
++ *
++ * Returns true if nesting is completely handled, otherwise:
++ *   *keyp   -> remaining key for caller to insert "value"
++ *   *baseop -> object node in which caller should insert "value"
++ */
++
++bool resolve_nested(int flags, char **keyp, char key_delim, char *value, JsonNode **baseop)
++{
++	char *member = NULL, *bo, *bc;		/* bracket open, close */
++	JsonNode *op;
++	int found = false;
++
++	resolve_path(keyp, key_delim, baseop);
+ 
+ 	/* Now check for trailing geo[] or geo[lat] */
+ 	if ((bo = strchr(*keyp, '[')) != NULL) {
+@@ -458,6 +466,7 @@ int member_to_object(JsonNode *object, int flags, char key_delim, char *kv)
+ 		}
+ 
+ 		*r = 0;		/* Chop at ":=" */
++		resolve_path(&kv, key_delim, &object);
+ 		json_append_member(object, kv, o);
+ 		return (0);
+ 	}

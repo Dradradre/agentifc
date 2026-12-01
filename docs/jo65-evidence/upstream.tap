@@ -1,0 +1,24 @@
+1..23
+ok 1 -  basic logo
+ok 2 -  basic logo (stdin)
+ok 3 -  basic two values
+ok 4 -  nested with executable
+ok 5 -  nested native
+ok 6 -  strings and numbers; pretty (Vanessa)
+ok 7 -  version check
+ok 8 -  data from file: text
+ok 9 -  data from file: base64-encoded
+ok 10 -  array: simple
+ok 11 -  array: true,false,null (native and string)
+ok 12 -  object: geo
+ok 13 -  object: face card jo logo
+ok 14 -  values: with equals signs in them
+ok 15 -  object from file
+ok 16 -  quotes in quotes
+ok 17 -  type coercion
+ok 18 -  nested objects with user-specified delimiter
+ok 19 -  read from pipe
+ok 20 -  read json array elements
+ok 21 -  read nested json elements
+ok 22 -  avoid reading from file if escaped \@
+ok 23 -  disable creation of null-valued keys

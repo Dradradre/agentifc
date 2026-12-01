@@ -1,0 +1,128 @@
+{
+  "case": "jpmens/jo#65",
+  "base": "a1c0239215a924fb4b7588e009091fe9bcb1ed2a",
+  "mode": "scripted CLI replay",
+  "models": null,
+  "clock": "logical",
+  "cli_versions": {
+    "claude": "2.1.323 (Claude Code)",
+    "codex": "codex-cli 0.171.0"
+  },
+  "platform": "Linux aarch64",
+  "per_agent_timeout_seconds": 180,
+  "gate_slots": 2,
+  "private_case_count": 3,
+  "trials": [
+    {
+      "base": "a1c0239215a924fb4b7588e009091fe9bcb1ed2a",
+      "before": {
+        "upstream_passed": 23,
+        "upstream_total": 23,
+        "issue_example_passed": false,
+        "authored_regression_passed": false
+      },
+      "shared_setup_seconds": 0.584,
+      "private_log_export_denied": true,
+      "sticky": {
+        "completed": false,
+        "needs_human": true,
+        "human_interventions": 0,
+        "public_verdict_bytes": "",
+        "repair_model_started": false,
+        "policy_seconds": 0.003
+      },
+      "gate": {
+        "completed": true,
+        "needs_human": false,
+        "human_interventions": 0,
+        "after": {
+          "upstream_passed": 23,
+          "upstream_total": 23,
+          "issue_example_passed": true,
+          "authored_regression_passed": true
+        },
+        "http_snapshots": [
+          "FAIL\n",
+          "FAIL\nPASS\n"
+        ],
+        "repair_cli_exit": 0,
+        "policy_seconds": 5.616,
+        "patch_sha256": "b041f90bec48997c6c4523eb99de0eaf2b3d8364c9ae825067f833b93f4647e9"
+      }
+    },
+    {
+      "base": "a1c0239215a924fb4b7588e009091fe9bcb1ed2a",
+      "before": {
+        "upstream_passed": 23,
+        "upstream_total": 23,
+        "issue_example_passed": false,
+        "authored_regression_passed": false
+      },
+      "shared_setup_seconds": 0.563,
+      "private_log_export_denied": true,
+      "sticky": {
+        "completed": false,
+        "needs_human": true,
+        "human_interventions": 0,
+        "public_verdict_bytes": "",
+        "repair_model_started": false,
+        "policy_seconds": 0.003
+      },
+      "gate": {
+        "completed": true,
+        "needs_human": false,
+        "human_interventions": 0,
+        "after": {
+          "upstream_passed": 23,
+          "upstream_total": 23,
+          "issue_example_passed": true,
+          "authored_regression_passed": true
+        },
+        "http_snapshots": [
+          "FAIL\n",
+          "FAIL\nPASS\n"
+        ],
+        "repair_cli_exit": 0,
+        "policy_seconds": 5.641,
+        "patch_sha256": "b041f90bec48997c6c4523eb99de0eaf2b3d8364c9ae825067f833b93f4647e9"
+      }
+    },
+    {
+      "base": "a1c0239215a924fb4b7588e009091fe9bcb1ed2a",
+      "before": {
+        "upstream_passed": 23,
+        "upstream_total": 23,
+        "issue_example_passed": false,
+        "authored_regression_passed": false
+      },
+      "shared_setup_seconds": 0.655,
+      "private_log_export_denied": true,
+      "sticky": {
+        "completed": false,
+        "needs_human": true,
+        "human_interventions": 0,
+        "public_verdict_bytes": "",
+        "repair_model_started": false,
+        "policy_seconds": 0.003
+      },
+      "gate": {
+        "completed": true,
+        "needs_human": false,
+        "human_interventions": 0,
+        "after": {
+          "upstream_passed": 23,
+          "upstream_total": 23,
+          "issue_example_passed": true,
+          "authored_regression_passed": true
+        },
+        "http_snapshots": [
+          "FAIL\n",
+          "FAIL\nPASS\n"
+        ],
+        "repair_cli_exit": 0,
+        "policy_seconds": 5.664,
+        "patch_sha256": "b041f90bec48997c6c4523eb99de0eaf2b3d8364c9ae825067f833b93f4647e9"
+      }
+    }
+  ]
+}
