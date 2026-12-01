@@ -150,6 +150,7 @@ class Cell:
                 (subpath "/bin")(subpath "/usr/bin")(subpath "/usr/libexec")
                 (subpath "/Library/Developer/CommandLineTools/usr")
                 (literal {q(exe)})(subpath {q(self.root)}))
+              (allow file-read* (literal "/dev/fd/0"))
               (allow file-read* (literal "/private/var/select/sh")(literal "/private/var/select/developer_dir")
                 (literal "/private/var/db/xcode_select_link"))
               (allow file-read-metadata (literal "/private/var/select")(literal "/Library/Developer/CommandLineTools")

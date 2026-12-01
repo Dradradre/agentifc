@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "agentifc"
-version = "0.3.0"
+version = "0.3.1"
 description = "Budgeted information release across coding-agent workspaces"
 requires-python = ">=3.11"
 license = "MIT AND GPL-2.0-or-later"

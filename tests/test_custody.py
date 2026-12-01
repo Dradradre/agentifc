@@ -152,3 +152,15 @@ def test_trace_scales_with_one_consistent_snapshot(vault):
     assert len(statements) == 1
     assert len(trace) == 253 and trace[-1]["id"] == output
     assert sum(source in event["parents"] for event in trace) == 250
+
+
+def test_cell_can_read_only_its_piped_standard_input():
+    from agentifc.isolate import Cell
+
+    cell = Cell()
+    try:
+        result = cell.run(["/bin/sh", "-c", "printf 'pipe-ok' | cat /dev/fd/0"])
+        assert result.returncode == 0
+        assert result.stdout == b"pipe-ok"
+    finally:
+        cell.close()
